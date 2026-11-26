@@ -1,0 +1,852 @@
+{
+ "academics": [
+  {
+   "file": "academics/01.webp",
+   "w": 476,
+   "h": 513,
+   "kb": 14
+  },
+  {
+   "file": "academics/02.webp",
+   "w": 918,
+   "h": 918,
+   "kb": 18
+  }
+ ],
+ "aiaa-aust-student-branch": [
+  {
+   "file": "aiaa-aust-student-branch/01.webp",
+   "w": 1400,
+   "h": 1665,
+   "kb": 30
+  },
+  {
+   "file": "aiaa-aust-student-branch/02.webp",
+   "w": 1280,
+   "h": 872,
+   "kb": 51
+  },
+  {
+   "file": "aiaa-aust-student-branch/03.webp",
+   "w": 1400,
+   "h": 635,
+   "kb": 40
+  },
+  {
+   "file": "aiaa-aust-student-branch/04.webp",
+   "w": 1400,
+   "h": 733,
+   "kb": 65
+  },
+  {
+   "file": "aiaa-aust-student-branch/05.webp",
+   "w": 1400,
+   "h": 813,
+   "kb": 112
+  },
+  {
+   "file": "aiaa-aust-student-branch/06.webp",
+   "w": 1400,
+   "h": 813,
+   "kb": 161
+  }
+ ],
+ "aust-robotics-club": [
+  {
+   "file": "aust-robotics-club/01.webp",
+   "w": 1400,
+   "h": 1401,
+   "kb": 57
+  },
+  {
+   "file": "aust-robotics-club/02.webp",
+   "w": 1400,
+   "h": 1051,
+   "kb": 183
+  },
+  {
+   "file": "aust-robotics-club/03.webp",
+   "w": 1400,
+   "h": 1050,
+   "kb": 119
+  }
+ ],
+ "awards-and-achievements": [
+  {
+   "file": "awards-and-achievements/01.webp",
+   "w": 720,
+   "h": 544,
+   "kb": 38
+  },
+  {
+   "file": "awards-and-achievements/02.webp",
+   "w": 853,
+   "h": 853,
+   "kb": 83
+  },
+  {
+   "file": "awards-and-achievements/03.webp",
+   "w": 718,
+   "h": 718,
+   "kb": 60
+  },
+  {
+   "file": "awards-and-achievements/04.webp",
+   "w": 960,
+   "h": 960,
+   "kb": 71
+  },
+  {
+   "file": "awards-and-achievements/05.webp",
+   "w": 1280,
+   "h": 948,
+   "kb": 122
+  }
+ ],
+ "cad-simulation": [
+  {
+   "file": "cad-simulation/01.webp",
+   "w": 367,
+   "h": 374,
+   "kb": 7
+  },
+  {
+   "file": "cad-simulation/02.webp",
+   "w": 524,
+   "h": 420,
+   "kb": 6
+  },
+  {
+   "file": "cad-simulation/03.webp",
+   "w": 336,
+   "h": 482,
+   "kb": 8
+  },
+  {
+   "file": "cad-simulation/04.webp",
+   "w": 514,
+   "h": 556,
+   "kb": 14
+  },
+  {
+   "file": "cad-simulation/05.webp",
+   "w": 459,
+   "h": 533,
+   "kb": 9
+  },
+  {
+   "file": "cad-simulation/06.webp",
+   "w": 399,
+   "h": 522,
+   "kb": 1
+  },
+  {
+   "file": "cad-simulation/07.webp",
+   "w": 530,
+   "h": 549,
+   "kb": 15
+  },
+  {
+   "file": "cad-simulation/08.webp",
+   "w": 1048,
+   "h": 343,
+   "kb": 17
+  },
+  {
+   "file": "cad-simulation/09.webp",
+   "w": 483,
+   "h": 335,
+   "kb": 6
+  },
+  {
+   "file": "cad-simulation/10.webp",
+   "w": 373,
+   "h": 289,
+   "kb": 3
+  },
+  {
+   "file": "cad-simulation/11.webp",
+   "w": 361,
+   "h": 290,
+   "kb": 5
+  },
+  {
+   "file": "cad-simulation/12.webp",
+   "w": 350,
+   "h": 396,
+   "kb": 8
+  },
+  {
+   "file": "cad-simulation/13.webp",
+   "w": 765,
+   "h": 321,
+   "kb": 17
+  },
+  {
+   "file": "cad-simulation/14.webp",
+   "w": 1400,
+   "h": 676,
+   "kb": 16
+  },
+  {
+   "file": "cad-simulation/15.webp",
+   "w": 1400,
+   "h": 676,
+   "kb": 54
+  },
+  {
+   "file": "cad-simulation/16.webp",
+   "w": 349,
+   "h": 775,
+   "kb": 9
+  },
+  {
+   "file": "cad-simulation/17.webp",
+   "w": 555,
+   "h": 775,
+   "kb": 32
+  },
+  {
+   "file": "cad-simulation/18.webp",
+   "w": 554,
+   "h": 775,
+   "kb": 36
+  },
+  {
+   "file": "cad-simulation/19.webp",
+   "w": 370,
+   "h": 224,
+   "kb": 5
+  },
+  {
+   "file": "cad-simulation/20.webp",
+   "w": 370,
+   "h": 224,
+   "kb": 5
+  },
+  {
+   "file": "cad-simulation/21.webp",
+   "w": 370,
+   "h": 224,
+   "kb": 6
+  },
+  {
+   "file": "cad-simulation/22.webp",
+   "w": 410,
+   "h": 253,
+   "kb": 5
+  },
+  {
+   "file": "cad-simulation/23.webp",
+   "w": 416,
+   "h": 270,
+   "kb": 8
+  },
+  {
+   "file": "cad-simulation/24.webp",
+   "w": 234,
+   "h": 314,
+   "kb": 2
+  },
+  {
+   "file": "cad-simulation/25.webp",
+   "w": 490,
+   "h": 265,
+   "kb": 8
+  },
+  {
+   "file": "cad-simulation/26.webp",
+   "w": 547,
+   "h": 297,
+   "kb": 11
+  },
+  {
+   "file": "cad-simulation/27.webp",
+   "w": 583,
+   "h": 297,
+   "kb": 11
+  },
+  {
+   "file": "cad-simulation/28.webp",
+   "w": 812,
+   "h": 405,
+   "kb": 9
+  },
+  {
+   "file": "cad-simulation/29.webp",
+   "w": 570,
+   "h": 312,
+   "kb": 9
+  },
+  {
+   "file": "cad-simulation/30.webp",
+   "w": 451,
+   "h": 339,
+   "kb": 5
+  },
+  {
+   "file": "cad-simulation/31.webp",
+   "w": 338,
+   "h": 259,
+   "kb": 4
+  },
+  {
+   "file": "cad-simulation/32.webp",
+   "w": 1010,
+   "h": 857,
+   "kb": 11
+  },
+  {
+   "file": "cad-simulation/33.webp",
+   "w": 1086,
+   "h": 857,
+   "kb": 13
+  },
+  {
+   "file": "cad-simulation/34.webp",
+   "w": 1010,
+   "h": 857,
+   "kb": 7
+  },
+  {
+   "file": "cad-simulation/35.webp",
+   "w": 980,
+   "h": 1396,
+   "kb": 30
+  },
+  {
+   "file": "cad-simulation/36.webp",
+   "w": 980,
+   "h": 1384,
+   "kb": 23
+  },
+  {
+   "file": "cad-simulation/37.webp",
+   "w": 960,
+   "h": 2048,
+   "kb": 21
+  },
+  {
+   "file": "cad-simulation/38.webp",
+   "w": 1221,
+   "h": 2048,
+   "kb": 139
+  },
+  {
+   "file": "cad-simulation/39.webp",
+   "w": 1280,
+   "h": 719,
+   "kb": 15
+  },
+  {
+   "file": "cad-simulation/40.webp",
+   "w": 1280,
+   "h": 719,
+   "kb": 18
+  },
+  {
+   "file": "cad-simulation/41.webp",
+   "w": 1400,
+   "h": 694,
+   "kb": 10
+  },
+  {
+   "file": "cad-simulation/42.webp",
+   "w": 1400,
+   "h": 694,
+   "kb": 8
+  },
+  {
+   "file": "cad-simulation/43.webp",
+   "w": 640,
+   "h": 224,
+   "kb": 204
+  },
+  {
+   "file": "cad-simulation/44.webp",
+   "w": 1253,
+   "h": 785,
+   "kb": 26
+  },
+  {
+   "file": "cad-simulation/45.webp",
+   "w": 715,
+   "h": 390,
+   "kb": 12
+  },
+  {
+   "file": "cad-simulation/46.webp",
+   "w": 715,
+   "h": 327,
+   "kb": 10
+  },
+  {
+   "file": "cad-simulation/47.webp",
+   "w": 1400,
+   "h": 729,
+   "kb": 244
+  },
+  {
+   "file": "cad-simulation/48.webp",
+   "w": 1400,
+   "h": 724,
+   "kb": 196
+  },
+  {
+   "file": "cad-simulation/49.webp",
+   "w": 1400,
+   "h": 729,
+   "kb": 118
+  },
+  {
+   "file": "cad-simulation/50.webp",
+   "w": 600,
+   "h": 361,
+   "kb": 441
+  },
+  {
+   "file": "cad-simulation/51.webp",
+   "w": 1400,
+   "h": 760,
+   "kb": 76
+  },
+  {
+   "file": "cad-simulation/52.webp",
+   "w": 640,
+   "h": 238,
+   "kb": 265
+  },
+  {
+   "file": "cad-simulation/53.webp",
+   "w": 1400,
+   "h": 784,
+   "kb": 42
+  },
+  {
+   "file": "cad-simulation/54.webp",
+   "w": 640,
+   "h": 257,
+   "kb": 839
+  },
+  {
+   "file": "cad-simulation/55.webp",
+   "w": 1016,
+   "h": 597,
+   "kb": 21
+  },
+  {
+   "file": "cad-simulation/56.webp",
+   "w": 640,
+   "h": 198,
+   "kb": 201
+  },
+  {
+   "file": "cad-simulation/57.webp",
+   "w": 640,
+   "h": 198,
+   "kb": 265
+  },
+  {
+   "file": "cad-simulation/58.webp",
+   "w": 1016,
+   "h": 490,
+   "kb": 16
+  },
+  {
+   "file": "cad-simulation/59.webp",
+   "w": 1016,
+   "h": 597,
+   "kb": 14
+  },
+  {
+   "file": "cad-simulation/60.webp",
+   "w": 1016,
+   "h": 597,
+   "kb": 192
+  },
+  {
+   "file": "cad-simulation/61.webp",
+   "w": 1175,
+   "h": 732,
+   "kb": 43
+  },
+  {
+   "file": "cad-simulation/62.webp",
+   "w": 1180,
+   "h": 703,
+   "kb": 68
+  },
+  {
+   "file": "cad-simulation/63.webp",
+   "w": 1173,
+   "h": 593,
+   "kb": 16
+  },
+  {
+   "file": "cad-simulation/64.webp",
+   "w": 1235,
+   "h": 666,
+   "kb": 99
+  },
+  {
+   "file": "cad-simulation/65.webp",
+   "w": 1084,
+   "h": 569,
+   "kb": 21
+  },
+  {
+   "file": "cad-simulation/66.webp",
+   "w": 1144,
+   "h": 559,
+   "kb": 40
+  }
+ ],
+ "electrical-vehicle": [
+  {
+   "file": "electrical-vehicle/01.webp",
+   "w": 683,
+   "h": 386,
+   "kb": 21
+  },
+  {
+   "file": "electrical-vehicle/02.webp",
+   "w": 695,
+   "h": 305,
+   "kb": 6
+  },
+  {
+   "file": "electrical-vehicle/03.webp",
+   "w": 728,
+   "h": 350,
+   "kb": 5
+  },
+  {
+   "file": "electrical-vehicle/04.webp",
+   "w": 1348,
+   "h": 705,
+   "kb": 37
+  },
+  {
+   "file": "electrical-vehicle/05.webp",
+   "w": 1280,
+   "h": 960,
+   "kb": 75
+  },
+  {
+   "file": "electrical-vehicle/06.webp",
+   "w": 1280,
+   "h": 960,
+   "kb": 9
+  },
+  {
+   "file": "electrical-vehicle/07.webp",
+   "w": 780,
+   "h": 667,
+   "kb": 30
+  },
+  {
+   "file": "electrical-vehicle/08.webp",
+   "w": 1123,
+   "h": 960,
+   "kb": 196
+  }
+ ],
+ "experience": [
+  {
+   "file": "experience/01.webp",
+   "w": 860,
+   "h": 178,
+   "kb": 6
+  },
+  {
+   "file": "experience/02.webp",
+   "w": 1400,
+   "h": 1077,
+   "kb": 93
+  },
+  {
+   "file": "experience/03.webp",
+   "w": 483,
+   "h": 371,
+   "kb": 16
+  },
+  {
+   "file": "experience/04.webp",
+   "w": 477,
+   "h": 581,
+   "kb": 21
+  },
+  {
+   "file": "experience/05.webp",
+   "w": 1400,
+   "h": 787,
+   "kb": 72
+  },
+  {
+   "file": "experience/06.webp",
+   "w": 470,
+   "h": 518,
+   "kb": 14
+  },
+  {
+   "file": "experience/07.webp",
+   "w": 980,
+   "h": 980,
+   "kb": 29
+  },
+  {
+   "file": "experience/08.webp",
+   "w": 780,
+   "h": 1052,
+   "kb": 25
+  },
+  {
+   "file": "experience/09.webp",
+   "w": 1400,
+   "h": 1867,
+   "kb": 88
+  },
+  {
+   "file": "experience/10.webp",
+   "w": 960,
+   "h": 1280,
+   "kb": 68
+  },
+  {
+   "file": "experience/11.webp",
+   "w": 720,
+   "h": 720,
+   "kb": 14
+  }
+ ],
+ "flood-relief-and-rescue-bot": [
+  {
+   "file": "flood-relief-and-rescue-bot/01.webp",
+   "w": 1400,
+   "h": 636,
+   "kb": 132
+  },
+  {
+   "file": "flood-relief-and-rescue-bot/02.webp",
+   "w": 1400,
+   "h": 1050,
+   "kb": 154
+  },
+  {
+   "file": "flood-relief-and-rescue-bot/03.webp",
+   "w": 1400,
+   "h": 1867,
+   "kb": 167
+  },
+  {
+   "file": "flood-relief-and-rescue-bot/04.webp",
+   "w": 1280,
+   "h": 964,
+   "kb": 164
+  },
+  {
+   "file": "flood-relief-and-rescue-bot/05.webp",
+   "w": 1200,
+   "h": 874,
+   "kb": 144
+  }
+ ],
+ "home": [
+  {
+   "file": "home/01.webp",
+   "w": 1400,
+   "h": 1772,
+   "kb": 100
+  }
+ ],
+ "mars-rover": [
+  {
+   "file": "mars-rover/01.webp",
+   "w": 1280,
+   "h": 1160,
+   "kb": 102
+  },
+  {
+   "file": "mars-rover/02.webp",
+   "w": 1080,
+   "h": 701,
+   "kb": 100
+  },
+  {
+   "file": "mars-rover/03.webp",
+   "w": 1280,
+   "h": 1013,
+   "kb": 125
+  },
+  {
+   "file": "mars-rover/04.webp",
+   "w": 1080,
+   "h": 810,
+   "kb": 144
+  },
+  {
+   "file": "mars-rover/05.webp",
+   "w": 1280,
+   "h": 960,
+   "kb": 150
+  },
+  {
+   "file": "mars-rover/06.webp",
+   "w": 960,
+   "h": 1213,
+   "kb": 128
+  }
+ ],
+ "publications": [
+  {
+   "file": "publications/01.webp",
+   "w": 1070,
+   "h": 753,
+   "kb": 79
+  },
+  {
+   "file": "publications/02.webp",
+   "w": 1049,
+   "h": 787,
+   "kb": 112
+  },
+  {
+   "file": "publications/03.webp",
+   "w": 1280,
+   "h": 960,
+   "kb": 77
+  },
+  {
+   "file": "publications/04.webp",
+   "w": 1039,
+   "h": 780,
+   "kb": 63
+  },
+  {
+   "file": "publications/05.webp",
+   "w": 657,
+   "h": 805,
+   "kb": 51
+  },
+  {
+   "file": "publications/06.webp",
+   "w": 1400,
+   "h": 950,
+   "kb": 72
+  }
+ ],
+ "research": [
+  {
+   "file": "research/01.webp",
+   "w": 1400,
+   "h": 475,
+   "kb": 30
+  },
+  {
+   "file": "research/02.webp",
+   "w": 1057,
+   "h": 741,
+   "kb": 31
+  },
+  {
+   "file": "research/03.webp",
+   "w": 1068,
+   "h": 263,
+   "kb": 21
+  },
+  {
+   "file": "research/04.webp",
+   "w": 1057,
+   "h": 260,
+   "kb": 17
+  },
+  {
+   "file": "research/05.webp",
+   "w": 1333,
+   "h": 610,
+   "kb": 34
+  },
+  {
+   "file": "research/06.webp",
+   "w": 735,
+   "h": 754,
+   "kb": 15
+  },
+  {
+   "file": "research/07.webp",
+   "w": 1000,
+   "h": 628,
+   "kb": 18
+  },
+  {
+   "file": "research/08.webp",
+   "w": 992,
+   "h": 623,
+   "kb": 21
+  },
+  {
+   "file": "research/09.webp",
+   "w": 1101,
+   "h": 512,
+   "kb": 18
+  },
+  {
+   "file": "research/10.webp",
+   "w": 1305,
+   "h": 617,
+   "kb": 24
+  }
+ ],
+ "sounding-rocket": [
+  {
+   "file": "sounding-rocket/01.webp",
+   "w": 1358,
+   "h": 659,
+   "kb": 38
+  },
+  {
+   "file": "sounding-rocket/02.webp",
+   "w": 1400,
+   "h": 582,
+   "kb": 23
+  },
+  {
+   "file": "sounding-rocket/03.webp",
+   "w": 1160,
+   "h": 652,
+   "kb": 89
+  },
+  {
+   "file": "sounding-rocket/04.webp",
+   "w": 960,
+   "h": 540,
+   "kb": 63
+  }
+ ],
+ "trainings-industrial-exposure": [
+  {
+   "file": "trainings-industrial-exposure/01.webp",
+   "w": 1400,
+   "h": 676,
+   "kb": 60
+  },
+  {
+   "file": "trainings-industrial-exposure/02.webp",
+   "w": 1400,
+   "h": 676,
+   "kb": 58
+  },
+  {
+   "file": "trainings-industrial-exposure/03.webp",
+   "w": 1400,
+   "h": 572,
+   "kb": 58
+  },
+  {
+   "file": "trainings-industrial-exposure/04.webp",
+   "w": 750,
+   "h": 1000,
+   "kb": 118
+  }
+ ]
+}
